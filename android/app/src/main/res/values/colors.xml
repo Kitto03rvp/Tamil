@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="leaf_primary">#1F6B3A</color>
+    <color name="leaf_primary_dark">#16522C</color>
+    <color name="leaf_bg">#F3F7EE</color>
+    <color name="leaf_bg_night">#0F1C14</color>
+    <color name="turmeric">#FFD56B</color>
+</resources>

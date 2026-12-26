@@ -1,0 +1,6 @@
+{
+  "name": "தமிழ்நாடு சமையல்",
+  "description": "Tamil Nadu recipe app in Tamil with scalable ingredient quantities, step timers, doneness signs, custom photos, and offline PWA/APK support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

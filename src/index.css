@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --leaf-bg: #f3f7ee;
+  --leaf-surface: #ffffff;
+  --leaf-surface-muted: #ebf2e4;
+  --leaf-ink: #17301f;
+  --leaf-muted: #516b57;
+  --leaf-accent: #1f6b3a;
+  --leaf-accent-hover: #17542d;
+  --leaf-accent-ink: #f8fbf5;
+  --leaf-chili: #b3261e;
+  --leaf-turmeric: #ffd56b;
+  --leaf-turmeric-soft: #ffebae;
+  --leaf-line: #d5e2cf;
+}
+
+.dark {
+  color-scheme: dark;
+  --leaf-bg: #0f1c14;
+  --leaf-surface: #17291d;
+  --leaf-surface-muted: #1e3325;
+  --leaf-ink: #e8f1e4;
+  --leaf-muted: #a3bba6;
+  --leaf-accent: #7fce93;
+  --leaf-accent-hover: #97d9a7;
+  --leaf-accent-ink: #0d1f14;
+  --leaf-chili: #ff9488;
+  --leaf-turmeric: #59440e;
+  --leaf-turmeric-soft: #3f300a;
+  --leaf-line: #2c4434;
+}
+
+@layer base {
+  html {
+    font-family: "Catamaran", system-ui, -apple-system, sans-serif;
+    background-color: var(--leaf-bg);
+    color: var(--leaf-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--leaf-bg);
+    color: var(--leaf-ink);
+    line-height: 1.65;
+  }
+
+  button,
+  a,
+  input,
+  label {
+    touch-action: manipulation;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.dish-hero-curve {
+  border-radius: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .dish-hero-curve {
+    border-radius: 2rem 1rem 2rem 1rem;
+  }
+}
+
+.turmeric-canvas {
+  background: linear-gradient(145deg, var(--leaf-turmeric) 0%, var(--leaf-turmeric-soft) 100%);
+}
